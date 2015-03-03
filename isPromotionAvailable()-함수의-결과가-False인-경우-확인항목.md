@@ -17,18 +17,18 @@ Logcat에 아래와 같은 로그가 있으면 정상적으로 프로모션 정�
 initializeSDK에서 useLoggingUserId를 true로 한 경우는 UserID를, false로 한 경우에는 DeviceID를 테스트 디바이스에 등록해야 합니다.
 테스트 디바이스 등록은 앱 설정 페이지에서 합니다.
 
-![image](https://raw.githubusercontent.com/hongseok/toastanalytics/master/wiki_images/isPromotion_1.png)
+![image](https://raw.githubusercontent.com/ToastAnalytics/ToastAnalytics/master/wiki_images/isPromotion_1.png)
 
 --
 
 ### 테스트 시작 상태인지 확인합니다.
 버튼이 "테스트 시작하기"상태면 클릭하여 상태를 "결과보기"로 변경해야 합니다.
 
-![image](https://raw.githubusercontent.com/hongseok/toastanalytics/master/wiki_images/isPromotion_2.png)
+![image](https://raw.githubusercontent.com/ToastAnalytics/ToastAnalytics/master/wiki_images/isPromotion_2.png)
 
 --
 
 ### 디바이스의 구글 설정에서 "관심기반 광고 선택 해제"가 체크되어있는지 확인합니다.
 해당 항목이 체크되어 있으면 프로모션 기능을 사용하지 않습니다.
 
-![image](https://raw.githubusercontent.com/hongseok/toastanalytics/master/wiki_images/isPromotion_3.png)
+![image](https://raw.githubusercontent.com/ToastAnalytics/ToastAnalytics/master/wiki_images/isPromotion_3.png)
