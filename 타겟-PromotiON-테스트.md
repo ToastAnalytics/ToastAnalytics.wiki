@@ -2,14 +2,14 @@
 아직 프로모션 진행 전 상태이기 때문에 이 역할을 할 수 있는 앱을 별도로 제공하고 있습니다.
 프로모션 등록 페이지에서 다운로드 받아서 설치한 후 테스트를 진행해야 합니다.
 
-![image](https://raw.githubusercontent.com/hongseok/toastanalytics/master/wiki_images/test_target_1.png)
+![image](https://raw.githubusercontent.com/ToastAnalytics/ToastAnalytics/master/wiki_images/test_target_1.png)
 
 --
 ### 노출
 인벤토리 테스트앱에서 내 앱의 AppKey를 입력하고 "프로모션 실행"을 누르면 프로모션 보드가 뜹니다.
 여기에 등록한 프로모션이 정상적을 노출되면 "노출" 단계 테스트가 완료됩니다.
 
-![image](https://raw.githubusercontent.com/hongseok/toastanalytics/master/wiki_images/test_target_2.png)
+![image](https://raw.githubusercontent.com/ToastAnalytics/ToastAnalytics/master/wiki_images/test_target_2.png)
 
 --
 
@@ -18,7 +18,7 @@
 설치된 경우는 게임을 실행합니다. (지금은 게임에 프로모션 적용중인 상태이니 보통은 설치되어 있는 상태입니다.)
 "게임하기" 버튼을 누르면 "실행" 단계 테스트가 완료됩니다.
 
-![image](https://raw.githubusercontent.com/hongseok/toastanalytics/master/wiki_images/test_target_3.png)
+![image](https://raw.githubusercontent.com/ToastAnalytics/ToastAnalytics/master/wiki_images/test_target_3.png)
 
 --
 
@@ -33,4 +33,4 @@
 
 check-mission을 요청하여 정상적으로 보상 응답을 받으면 미션/보상 단계가 완료됩니다.
 
-![image](https://raw.githubusercontent.com/hongseok/toastanalytics/master/wiki_images/test_target_4.png)
+![image](https://raw.githubusercontent.com/ToastAnalytics/ToastAnalytics/master/wiki_images/test_target_4.png)
