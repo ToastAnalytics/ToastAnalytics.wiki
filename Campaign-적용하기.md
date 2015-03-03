@@ -26,7 +26,7 @@ showCampaign/hideCampaing은 게임에서 다양한 방법으로 사용할 수 �
 
     GameAnalytics.showCampaign("CAMPAIGN_SPACE")
 
-자세한 구현은 [Unity Sample Code](https://github.com/hongseok/toastanalytics/tree/master/SampleCode/Unity)를 참고하세요
+자세한 구현은 [Unity Sample Code](https://github.com/ToastAnalytics/ToastAnalytics/tree/master/SampleCode/Unity)를 참고하세요
 
 
 프로모션 이미지가 노출되면서 아래와 같은 로그가 남습니다. (해당 사용자에게 프로모션 이미지가 노출되었다는 정보를 서버로 전송한 로그)
