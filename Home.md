@@ -7,6 +7,7 @@ Toast Analytics & Promotion 적용 방법 정리.
 ## Analytics
 * [Store에서 가져온 상품 가격 정보를 tracePurhcase에서 사용하기](Store에서 가져온 상품 가격 정보를 tracePurhcase에서 사용하기)
 * [Campaign 적용하기](Campaign 적용하기)
+* [Campaign 버튼이 클릭되지 않는 경우 조치방법](Campaign 버튼이 클릭되지 않는 경우 조치방법)
 
 ## Promotion
 * [인벤토리 PromotiON 테스트](인벤토리 PromotiON 테스트)
