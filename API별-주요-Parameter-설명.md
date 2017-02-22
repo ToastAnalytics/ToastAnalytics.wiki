@@ -6,7 +6,6 @@
 
 ## setUserId
 * userId - 앱에서 사용자를 구분하는 값입니다. userid, memberno, kakaono, facebookid등 게임 내에서 사용자를 구분할 수 있는 값을 사용하면 됩니다. initializeSDK에서 useLoggingUserId을 true로 설정했으면 반드시 입력해야 합니다. false로 설정한 경우에도 promotion이나 campaign을 사용하려면 역시 입력해야 합니다.
-* useCampaignOrPromotion - 프로모션이나 캠페인을 사용하는 경우 true입니다.
 
 ## traceFriendCount
 * friendCount - 현재 사용자의 친구 숫자 입니다. 일반적으로 소셜 그래프 로딩 완료 시점에 호출합니다.
